@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+matplotlib
+scikit-learn
+joblib
+faiss-cpu
+sentence-transformers
+ollama

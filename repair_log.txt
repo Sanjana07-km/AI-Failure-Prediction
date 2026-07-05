@@ -1,0 +1,35 @@
+Repair Log
+
+Incident 101
+
+Temperature reached 320 K.
+
+Torque increased to 70 Nm.
+
+Bearing replacement solved the issue.
+
+----------------------------
+
+Incident 102
+
+Tool wear exceeded 220 minutes.
+
+Machine stopped unexpectedly.
+
+Tool replacement restored operation.
+
+----------------------------
+
+Incident 103
+
+Cooling fan failure caused overheating.
+
+Replacing the cooling fan fixed the problem.
+
+----------------------------
+
+Incident 104
+
+High vibration was caused by shaft misalignment.
+
+Realignment reduced vibration levels.
