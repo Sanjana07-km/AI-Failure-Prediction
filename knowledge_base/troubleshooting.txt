@@ -1,0 +1,39 @@
+Troubleshooting Guide
+
+If temperature exceeds the normal operating range:
+
+Check coolant flow.
+
+Inspect cooling fan.
+
+Verify lubrication.
+
+-------------------
+
+If torque increases suddenly:
+
+Inspect bearings.
+
+Check spindle alignment.
+
+Reduce machine load.
+
+-------------------
+
+If tool wear is excessive:
+
+Replace the tool.
+
+Calibrate the machine.
+
+Inspect cutting conditions.
+
+-------------------
+
+If vibration increases:
+
+Inspect shaft alignment.
+
+Check motor mounting bolts.
+
+Balance rotating components.

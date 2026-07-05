@@ -1,0 +1,17 @@
+Machine Maintenance Manual
+
+High process temperature may indicate insufficient cooling or excessive friction.
+
+High torque often results from overloaded components or worn bearings.
+
+High rotational speed combined with elevated temperature can damage the spindle.
+
+Tool wear beyond 200 minutes significantly increases failure risk.
+
+Inspect bearings every 500 operating hours.
+
+Lubricate moving components every 250 hours.
+
+Replace damaged tools immediately.
+
+Monitor vibration continuously to detect imbalance or misalignment.

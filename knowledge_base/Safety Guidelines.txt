@@ -1,0 +1,13 @@
+Safety Guidelines
+
+Disconnect power before maintenance.
+
+Wear protective gloves.
+
+Use safety goggles.
+
+Never service rotating equipment while running.
+
+Verify emergency stop functionality after maintenance.
+
+Record every repair in the maintenance log.

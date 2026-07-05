@@ -1,3 +1,4 @@
+
 streamlit
 pandas
 numpy
@@ -7,3 +8,6 @@ joblib
 faiss-cpu
 sentence-transformers
 ollama
+sqlalchemy
+pymysql
+python-dotenv
