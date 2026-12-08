@@ -2,12 +2,19 @@
 streamlit
 pandas
 numpy
-matplotlib
 scikit-learn
+matplotlib
+seaborn
 joblib
-faiss-cpu
-sentence-transformers
-ollama
 sqlalchemy
 pymysql
 python-dotenv
+faiss-cpu
+sentence-transformers
+ollama
+<<<<<<< HEAD
+sqlalchemy
+pymysql
+python-dotenv
+=======
+>>>>>>> a3471b5 (Save SQL project and application updates)
